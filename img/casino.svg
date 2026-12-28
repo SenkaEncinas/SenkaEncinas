@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 136" role="img" aria-label="LED Casino"><rect x=".5" y=".5" width="389" height="135" rx="12" fill="#0D0B1A" stroke="#2A2650"/><rect x="18" y="20" width="46" height="46" rx="11" fill="#1D1940"/><g transform="translate(29,31)" fill="none" stroke="#00FFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect width="12" height="12" x="2" y="10" rx="2" ry="2" />
+  <path d="m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6" />
+  <path d="M6 18h.01" />
+  <path d="M10 14h.01" />
+  <path d="M15 6h.01" />
+  <path d="M18 9h.01" />
+</g><g font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif"><text x="80" y="37" font-size="18" font-weight="700" fill="#fff">LED Casino</text><text x="80" y="60" font-size="14" fill="#C9C6E8">Juego con 160 LEDs, pantalla OLED y</text><text x="80" y="79" font-size="14" fill="#C9C6E8">control por WiFi.</text><text x="80" y="112" font-size="13" font-weight="600" fill="#00FFFF">ESP32 · API REST</text></g></svg>
